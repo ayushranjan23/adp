@@ -1,0 +1,12 @@
+{
+  "app": "npx ts-node -P infrastructure/tsconfig.json infrastructure/bin/cdk.ts",
+  "context": {
+    "environment": "dev",
+    "projectName": "data-pipeline",
+    "tags": {
+      "project": "aws-data-pipeline",
+      "owner": "engineering",
+      "cost-center": "data"
+    }
+  }
+}
